@@ -13,7 +13,7 @@ Get values of input (4 bits) and let to a display of 7 parts
 
 ## How to test
 
-Connecting an switch of 4 positions in the input ui_in[3:0] and a display of 7 seg in uo_out
+Connecting an switch of 4 positions in the input ui_in[3:0] and a display of 7 seg in uo_out[6:0]
 
 ## External hardware
 
