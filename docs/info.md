@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Get values of input (4 bits) and let to a display of 7 parts 
 
 ## How to test
 
-Explain how to use your project
+Connecting an switch of 4 positions in the input ui_in[3:0] and a display of 7 seg in uo_out
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+DIP switch, Display 7 seg
